@@ -9,7 +9,7 @@ Author: [Marat Aksanov](https://aksanov.digital/en/books/meta-ads) ([ORCID 0009-
 ## Download
 
 - Book page: [aksanov.digital/en/books/meta-ads](https://aksanov.digital/en/books/meta-ads)
-- Files: [latest release](https://github.com/aksanovdgtl-cmyk/meta-ads-book-en/releases/latest) (PDF and EPUB)
+- Files: [PDF](https://github.com/aksanovdgtl-cmyk/meta-ads-book-en/raw/main/meta-ads-book-en-free-v1.0.pdf), [EPUB](https://github.com/aksanovdgtl-cmyk/meta-ads-book-en/raw/main/meta-ads-book-en-free-v1.0.epub)
 
 ## Free and full editions
 
