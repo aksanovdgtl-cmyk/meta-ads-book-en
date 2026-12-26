@@ -8,6 +8,7 @@ authors:
     orcid: "https://orcid.org/0009-0005-1869-2548"
     website: "https://aksanov.digital"
 version: "1.0"
+doi: 10.5281/zenodo.25650921
 date-released: 2026-12-26
 url: "https://aksanov.digital/en/books/meta-ads"
 repository-code: "https://github.com/aksanovdgtl-cmyk/meta-ads-book-en"
@@ -28,6 +29,7 @@ preferred-citation:
       given-names: Marat
       orcid: "https://orcid.org/0009-0005-1869-2548"
   year: 2026
+  doi: 10.5281/zenodo.25650921
   edition: "1.0"
   languages:
     - en
