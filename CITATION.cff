@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you cite this book, please use the preferred citation below."
+title: "Meta Ads 2027: What You Still Control (Free Edition)"
+abstract: "A practical guide to Facebook and Instagram ads for the US market. Free edition: 134 pages, 27 chapters in 7 parts, glossary, launch checklist."
+authors:
+  - family-names: Aksanov
+    given-names: Marat
+    orcid: "https://orcid.org/0009-0005-1869-2548"
+    website: "https://aksanov.digital"
+version: "1.0"
+date-released: 2026-12-26
+url: "https://aksanov.digital/en/books/meta-ads"
+repository-code: "https://github.com/aksanovdgtl-cmyk/meta-ads-book-en"
+keywords:
+  - Meta Ads
+  - Facebook Ads
+  - Instagram Ads
+  - Advantage+
+  - Conversions API
+  - Meta Pixel
+  - lead generation
+  - paid social
+preferred-citation:
+  type: book
+  title: "Meta Ads 2027: What You Still Control (Free Edition)"
+  authors:
+    - family-names: Aksanov
+      given-names: Marat
+      orcid: "https://orcid.org/0009-0005-1869-2548"
+  year: 2026
+  edition: "1.0"
+  languages:
+    - en
+  publisher:
+    name: "Marat Aksanov"
+  url: "https://aksanov.digital/en/books/meta-ads"
